@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:\\SDK\\LLVM\\lib\\clang\\21\\include",
+                "D:\\SDK\\LLVM\\include",
+                "D:\\SDK\\LLVM\\include\\clang-c",
+                "D:\\SDK\\LLVM\\include\\llvm-c"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "D:\\SDK\\LLVM\\bin\\clang++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-clang-x64"
+        }
+    ],
+    "version": 4
+}
